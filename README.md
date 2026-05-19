@@ -30,6 +30,3 @@ Mô hình bám sát xu hướng giao thông thực tế, khắc phục hiện t�
 * Vũ Tiến Đạt (23000111)
 * Trần Đức Kiên (23000131)
 * Tạ Văn Nghĩa (23000145)
-
-**Giảng viên hướng dẫn:**
-* TS. Lê Huy Hoàng
